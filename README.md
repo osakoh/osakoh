@@ -1,115 +1,103 @@
-<a href="mailto:michael@lumemiclabs.com?subject=Project%20enquiry">
+<a href="mailto:michael.osakoh@gmail.com?subject=Project%20enquiry">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Available for new projects. Independent software consultant. You bring the problem, I ship the software that fixes it. I build web platforms, tools that read your paperwork, upgrades for old code and back ends that keep running." src="./assets/hero-light.svg" width="100%">
+  <img alt="Lead software engineer. AI platforms that read documents and cite every value. Sole builder from data model to production on Django, React, AWS and Kubernetes. Based in Canada, remote. Open to roles and contracts." src="./assets/hero-light.svg" width="100%">
 </picture>
 </a>
 
 <p align="center">
-  <a href="mailto:michael@lumemiclabs.com?subject=Project%20enquiry"><img alt="Email me about a project" src="https://img.shields.io/badge/Email%20me%20about%20a%20project-F59E0B?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-  <img alt="Remote, worldwide" src="https://img.shields.io/badge/Remote-Worldwide-3B82F6?style=for-the-badge&logo=googleearth&logoColor=white">
-  <img alt="Open to projects and contracts" src="https://img.shields.io/badge/Open%20to-Projects%20%26%20contracts-14B8A6?style=for-the-badge">
+  <a href="mailto:michael.osakoh@gmail.com?subject=Project%20enquiry"><img alt="Email me about a project" src="https://img.shields.io/badge/Email%20me%20about%20a%20project-2A5A8C?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <img alt="Based in Canada, remote" src="https://img.shields.io/badge/Based%20in-Canada%2C%20remote-16324F?style=for-the-badge&logo=googleearth&logoColor=white">
+  <img alt="Open to roles and contracts" src="https://img.shields.io/badge/Open%20to-Roles%20%26%20contracts-5B6169?style=for-the-badge">
 </p>
 
+**I'm Michael Osarodion, a lead software engineer.** I build AI platforms that read documents, cite the source of every value and leave the final call to a person. I build them alone from the data model to production and hand them over working and documented. I also built AWS security tooling for a security team.
 
-<p align="center"><b>Hi, I'm Michael Osarodion.</b> Businesses come to me when they have a problem that software should already be solving. I talk to the people who will use it, build it in pieces you can try as we go, and hand it over working and written up, so your team is never stuck waiting on me.</p>
+## Results
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img alt="Live platforms in 4 sectors: public sector, building safety, finance and education. Document reading cut from over 90 seconds to under 25. 400+ files moved to Python 3. About 1,500 automated tests kept passing. Delivered inside a public sector team. AWS DevOps Professional, CKAD and SnowPro Core certified." src="./assets/stats-light.svg" width="100%">
-</picture>
+| Result | How |
+|---|---|
+| Invoice reading 3.6x faster | I rebuilt extraction: from over 90 seconds per invoice to under 25 |
+| AI answers 40% cheaper | I measured search changes that also made answers more accurate |
+| About $13 a month for 100,000 invoices | I worked out the hosting cost from measured use |
+| PDF reading 28% faster | I benchmarked four readers on real documents, same accuracy |
+| A live learning platform moved from Python 2 to 3 | I moved Django and Celery code bases with the full test suite running throughout |
+| Certified | AWS Cloud Practitioner, CKAD (Kubernetes), SnowPro Core (Snowflake) |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-build-dark.svg">
-  <img alt="What I can build for you" src="./assets/head-build-light.svg" width="100%">
-</picture>
+## Selected work
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/services-dark.svg">
-  <img alt="One platform, many customers. Paperwork that fills itself in. Old code, made new again. Back ends that stay up." src="./assets/services-light.svg" width="100%">
-</picture>
+### AI building safety compliance platform
+I built a multi-tenant platform where each organization sees only its own buildings. It sorts uploaded safety documents by kind and reads them into fields. Every value shows its page, its quote and a High, Medium or Low confidence band, and a person confirms it before it counts. I was the sole engineer and handed it over with full documentation.<br>
+<sub>Django · PostgreSQL · Celery · Next.js · Docker · <a href="https://www.twine.net/mokoh/c21aap0/multi-tenant-building-safety-platform-ai-extraction-with-human-review">Technical write-up</a></sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-arch-dark.svg">
-  <img alt="How a typical platform fits together" src="./assets/head-arch-light.svg" width="100%">
-</picture>
+### AI invoice processing platform
+It reads PDFs and phone photos from any supplier into the format a tax law change set for finance systems, with no template per supplier. It runs three checks on every invoice, sends doubtful ones to a person, and switches AI provider when one goes down.<br>
+<sub>Django REST Framework · Celery · RabbitMQ · React · AWS · Terraform · <a href="https://www.twine.net/mokoh/c1yzia0/invoice-processing-api-reading-documents-into-finance-systems">Technical write-up</a></sub>
+
+### Multi-tenant AI assistant for teams
+People ask a question and get an answer from their team's documents, with the source quoted beside every claim. A quality gate in CI blocks any change that makes answers worse. An AI agent drafts document fixes and waits for a person to approve them. The database keeps each team's data apart, and each team has a monthly spending limit.<br>
+<sub>FastAPI · PostgreSQL with pgvector · LangGraph · MCP · Next.js · TypeScript · <a href="https://www.twine.net/mokoh/c222cb0/rag-document-assistant-with-llm-agents-cited-answers-controlled-cost-nextjs-typescript-python">Technical write-up</a></sub>
+
+### Compliance report platform for fire engineers
+Engineers fill in one form and get the finished Word report back after review and approval by role. I rebuilt the template after their first demo, fixed a slowing dashboard (N+1 queries, missing indexes) and wrote the user guides.<br>
+<sub>Django · PostgreSQL · Celery · python-docx · Terraform · <a href="https://www.twine.net/mokoh/c1yzib0/enterprise-document-management-and-compliance-platform">Technical write-up</a></sub>
+
+### Emergency kill switch for an analytics platform
+One message cuts the platform off the network, and one message restores every rule it removed. It runs in dry-run mode until someone switches that off. I wrote the design documents and the test-run report the security team holds.<br>
+<sub>AWS Lambda · SNS · DynamoDB · Terraform</sub>
+
+### Zero-downtime releases with automatic rollback
+Blue-green releases with canary traffic shifting roll a failed release back on their own. I built every environment from the same shared Terraform modules, with no manual step from merge to production.<br>
+<sub>ECS · CodeDeploy · ECR · EventBridge · GitHub Actions</sub>
+
+### Secure cloud desktops, GPU included
+I set up one audited security log for every desktop and led a weekly meeting with the security team. We split a bulky desktop image into a lean base you patch once, and I built and deployed the Nvidia GPU desktop.<br>
+<sub>Kubernetes · Argo CD · Istio · Fluentd · Prometheus · Grafana</sub>
+
+### Central government data platform and a financial advisors' platform
+Staff configure datasets in a step-by-step form that saves as they go, and approved changes reach other systems automatically. For financial advisors, I built Angular micro-frontends with design-system components that work in any framework.<br>
+<sub>Flask · FastAPI · Angular · TypeScript · Stencil · Node.js</sub>
+
+### Real-time collaboration, AR and streaming
+A task board shows every change in every open browser at once, and two people editing one task never overwrite each other. An AR app checks your furniture fits a rental before you move (pre-release). A developer networking platform pulls in each person's GitHub repositories.<br>
+<sub>TypeScript · Hono · React · PostgreSQL · React Native · MongoDB · <a href="https://www.twine.net/mokoh/c1z7jo0/developer-networking-platform">Networking platform write-up</a></sub>
+
+<sub>I keep client names and code private, and I'll walk you through any of these on a call.</sub>
+
+## What a client said
+
+<p align="center"><img src="./assets/recommendation.png" alt="A written recommendation from a client" width="720"></p>
+
+## How a typical platform fits together
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
-  <img alt="C4 container diagram. Your customer uses the web app built in Next.js and React. It talks to a Django REST API holding the rules and permissions. The API reads and writes a PostgreSQL database where each customer is kept apart, and queues heavy work in Redis or RabbitMQ. Celery workers pick the work up, ask an external AI provider to read documents, with a backup ready, and save the results back to the database." src="./assets/architecture-light.svg" width="100%">
+  <img alt="C4 container diagram. Your customer uses the web app built in Next.js and React. It talks to a Django REST API holding the rules and permissions. The API reads and writes a PostgreSQL database that keeps each customer apart, and queues heavy work in Redis or RabbitMQ. Celery workers pick the work up, ask an external AI provider to read documents, with a backup ready, and save the results back to the database." src="./assets/architecture-light.svg" width="100%">
 </picture>
 
-<p align="center"><sub>Your customer never waits on slow work. The API answers straight away, the heavy reading happens in the background, and if one AI provider goes down the other takes over.</sub></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-proof-dark.svg">
-  <img alt="Real problems I have solved" src="./assets/head-proof-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
-  <img alt="AI product, live: answers from your own documents, with a quote behind every claim and each answer 40 percent cheaper after a measured change. Team collaboration, live: a TypeScript task board where every change reaches everyone at once, with 403 tests. Building safety: safety paperwork read for you and confirmed by a person. Finance and tax: any invoice in one clean format, under 25 seconds instead of over 90. Public sector: one sign-in, every step saved as you go. Education technology: 400+ files moved from Python 2 to Python 3. Cloud platform and security: a bulky, slow-booting desktop image that was hard to patch, rebuilt into lean images up to Nvidia GPU that start quicker and are patched in one place, with one audited log feed. Financial services: reusable web components for a financial advisors platform." src="./assets/work-light.svg" width="100%">
-</picture>
-
-<p align="center"><sub>Client names and code stay private. Happy to walk you through any of these on a call.</sub></p>
-
-> [!TIP]
-> **Want the full story?** Each project has its own public write-up, covering the parts most people never see:
->
-> | Project | What the write-up shows |
-> |---|---|
-> | **[Multi-Tenant Building Safety Platform](https://www.twine.net/mokoh/c21aap0/multi-tenant-building-safety-platform-ai-extraction-with-human-review)** | Many client organisations on one system, documents read into fields, a person confirming every value |
-> | **[Invoice Processing API, reading documents into finance systems](https://www.twine.net/mokoh/c1yzia0/invoice-processing-api-reading-documents-into-finance-systems)** | Reading cut from over 90 seconds to under 25, hosting at about 13 dollars a month for 100,000 invoices, automatic switching between AI providers, C4 diagrams |
-> | **[Enterprise Document Management and Compliance Platform](https://www.twine.net/mokoh/c1yzib0/enterprise-document-management-and-compliance-platform)** | Engineers' reports built from a form, a review and approval step, a dashboard of what is where |
-> | **Document answers assistant** | Retrieval with sources, every tuning choice measured, each team kept apart in the database, live on a server with backups restored and checked |
-> | **Team task board)** | TypeScript end to end, live updates on every screen with reconnects, permissions tested from the refused side, a small locked-down container |
-
-
-<h3 align="center">What a client said</h3>
-<p align="center"><img src="./assets/recommendation.png" alt="A written recommendation from a client" width="720"></p>
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-process-dark.svg">
-  <img alt="How we would work together" src="./assets/head-process-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/process-dark.svg">
-  <img alt="1. Understand: I listen first and ask the awkward questions. 2. Design: a clear plan, with the price of each option. 3. Build: small pieces you can try every week. 4. Prove: tests behind every rule. 5. Launch: live, written up and yours to run." src="./assets/process-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-ways-dark.svg">
-  <img alt="Ways to work with me" src="./assets/head-ways-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ways-dark.svg">
-  <img alt="Build it from scratch: clear scope and price up front. Join your team: works in your tools and sprints. Rescue or upgrade: an honest health check first, then upgrades in small, safe steps." src="./assets/ways-light.svg" width="100%">
-</picture>
+Your customer never waits on slow work. The API answers at once, workers do the heavy reading in the background, and a second AI provider takes over if the first goes down.
 
 <details>
 <summary><b>For developers checking my thinking</b></summary>
 
 <br>
 
-| What I chose | Why it matters to you |
+| What I chose | What you get |
 |---|---|
-| Keep what the AI read apart from what a person typed | A correction someone made by hand is never wiped out by the next automatic read |
-| Let fixed rules make the decisions, and let AI only read | The same document always gets the same answer, and anyone can see why |
-| Quick pattern matching for easy fields, a full-page read for the rest | That mix is what took reading from over 90 seconds to under 25 |
-| Work out hosting costs from real usage, not price lists | You know what it will cost on your busiest day before you sign up |
-| Upgrade in small steps, fixing the risky parts first | The business keeps running, and nothing breaks quietly in the background |
-| Save long forms one step at a time | People get interrupted, and they should never lose what they typed |
+| Keep what the AI read apart from what a person typed | The next automatic read never wipes out a hand correction |
+| Let fixed rules decide, and let AI only read | The same document always gets the same answer, and anyone can see why |
+| Pattern matching for easy fields, a full-page read for the rest | Reading time fell from over 90 seconds to under 25 |
+| Hosting costs from real usage | You know the cost of your busiest day before you sign up |
+| Upgrade in small steps, risky parts first | The business keeps running, and every break shows up at once |
+| Save long forms one step at a time | People who get interrupted never lose what they typed |
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/head-stack-dark.svg">
-  <img alt="Tools I use every day" src="./assets/head-stack-light.svg" width="100%">
-</picture>
+## Working with me
+
+I join a team as a senior or lead engineer, or take a build from a blank page to production alone. I ask the awkward questions first and ship something you can try every week. Every rule gets a test, and your team gets the guides to run it without me.
+
+## Tools I use every day
 
 <p align="center">
   <picture>
@@ -123,15 +111,12 @@
   </picture>
 </p>
 
-<p align="center"><sub>Plus Celery, OCR and AI models from several providers, with a backup ready if one goes down.</sub></p>
+<p align="center"><sub>Plus Celery, LangGraph, MCP, pgvector, OCR and AI models from several providers, with a backup ready if one goes down.</sub></p>
 
-<br>
+## Get in touch
 
-<a href="mailto:michael@lumemiclabs.com?subject=Project%20enquiry">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-dark.svg">
-  <img alt="Got something that needs building? Send two lines: what is slowing you down, and when you need it fixed. Email me." src="./assets/contact-light.svg" width="100%">
-</picture>
-</a>
+Send two lines: what's slowing you down, and when you need it fixed. I'll reply with a straight answer.
+
+<a href="mailto:michael.osakoh@gmail.com?subject=Project%20enquiry"><img alt="Email me about a project" src="https://img.shields.io/badge/Email%20me-michael.osakoh%40gmail.com-2A5A8C?style=for-the-badge&logo=maildotru&logoColor=white"></a>
 
 <p align="center"><sub>© 2026 Lumemic Labs. All rights reserved. This page is not open source. Its words, images and diagrams may not be copied or reused without written permission. See <a href="./LICENSE">LICENSE</a>.</sub></p>
