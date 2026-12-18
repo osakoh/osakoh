@@ -7,11 +7,24 @@
 
 <p align="center">
   <a href="mailto:michael.osakoh@gmail.com?subject=Project%20enquiry"><img alt="Email me about a project" src="https://img.shields.io/badge/Email%20me%20about%20a%20project-2A5A8C?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="https://osakoh.github.io/"><img alt="View my portfolio" src="https://img.shields.io/badge/View-My%20portfolio-16324F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <img alt="Based in Canada, remote" src="https://img.shields.io/badge/Based%20in-Canada%2C%20remote-16324F?style=for-the-badge&logo=googleearth&logoColor=white">
   <img alt="Open to roles and contracts" src="https://img.shields.io/badge/Open%20to-Roles%20%26%20contracts-5B6169?style=for-the-badge">
 </p>
 
 **I'm Michael Osarodion, a lead software engineer.** I build AI platforms that read documents, cite the source of every value and leave the final call to a person. I build them alone from the data model to production and hand them over working and documented. I also built AWS security tooling for a security team.
+
+## What I can do for your team
+
+| Skill | What you get |
+|---|---|
+| AI and LLM engineering | RAG with cited answers, agents on LangGraph and MCP, document extraction and OCR, answer-quality tests in CI, a backup model provider and a spending cap |
+| Backend and APIs | REST APIs in Django, FastAPI, Flask or Node.js, multi-tenant data kept apart, queues and workers on Celery and RabbitMQ, PostgreSQL tuned for speed |
+| Frontend and mobile | React, Next.js and Angular apps in TypeScript, real-time screens, shared design-system components, React Native for mobile |
+| Cloud and DevOps | AWS and Terraform, Docker and Kubernetes with Argo CD, CI/CD on GitHub Actions or GitLab, releases that roll back on their own, logs and metrics in one place |
+| Security | Audit logs, role-based access, emergency shutdown controls, a person signing off anything the AI reads |
+| Data | Pipelines on Snowflake, dbt, Airflow and Kafka, analysis in pandas |
+| Leading and writing | I lead a build alone or inside a team, run meetings with security teams and clients, and write the design documents, runbooks and guides your team works from |
 
 ## Results
 
